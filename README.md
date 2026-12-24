@@ -7,6 +7,11 @@ Android builds (signed APKs) of Garv's apps. Source code lives in private reposi
 | Hazina | [hazina.apk](https://github.com/Garv2003/releases/releases/download/hazina-latest/hazina.apk) | [hazina-v*](https://github.com/Garv2003/releases/releases?q=hazina-v&expanded=true) |
 | Jikai | [jikai.apk](https://github.com/Garv2003/releases/releases/download/jikai-latest/jikai.apk) | [jikai-v*](https://github.com/Garv2003/releases/releases?q=jikai-v&expanded=true) |
 | Quillo | [quillo.apk](https://github.com/Garv2003/releases/releases/download/quillo-latest/quillo.apk) | [quillo-v*](https://github.com/Garv2003/releases/releases?q=quillo-v&expanded=true) |
+| Hakobune | [hakobune.apk](https://github.com/Garv2003/releases/releases/download/hakobune-latest/hakobune.apk) | [hakobune-v*](https://github.com/Garv2003/releases/releases?q=hakobune-v&expanded=true) |
+| Kura | [kura.apk](https://github.com/Garv2003/releases/releases/download/kura-latest/kura.apk) | [kura-v*](https://github.com/Garv2003/releases/releases?q=kura-v&expanded=true) |
+| Kakei | [kakei.apk](https://github.com/Garv2003/releases/releases/download/kakei-latest/kakei.apk) | [kakei-v*](https://github.com/Garv2003/releases/releases?q=kakei-v&expanded=true) |
+| Tilt Maze | [tiltmaze.apk](https://github.com/Garv2003/releases/releases/download/tiltmaze-latest/tiltmaze.apk) | [tiltmaze-v*](https://github.com/Garv2003/releases/releases?q=tiltmaze-v&expanded=true) |
+| Vidbite | [vidbite.apk](https://github.com/Garv2003/releases/releases/download/vidbite-latest/vidbite.apk) | [vidbite-v*](https://github.com/Garv2003/releases/releases?q=vidbite-v&expanded=true) |
 
 ## How releases are named
 
